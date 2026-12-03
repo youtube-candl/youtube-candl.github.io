@@ -1,9 +1,36 @@
 <html>
-  <head>
-    <meta charset="UTF-8">
-  </head>
-  <body>
-    <header style="border: 2px solid black;"><h1 style="text-align: center;">Candl - yt-tools</h1></header>
-    <p><a href="https://youtube-candl.github.io/candl-thumbnail-v1/index.html">thumbnail downloader</a></p>
-  </body>
+<head>
+<meta charset="UTF-8">
+</head>
+<body id="body">
+<header style="border: 2px solid black; box-shadow: 5px 5px 15px black;  border-radius: 100px; background: linear-gradient(skyblue, blue); color: white;"><h1 style="text-align: center;">Candl - yt-tools<font size="1" color="white">&copy;renkalab</font></h1><p style="text-align: center;">page:<button onclick="light();">light mode</button><button onclick="dark();">dark mode</button><button onclick="small();">small</button><button onclick="big();">big</button><button onclick="reset();">reset</button></p></header>
+<h2>contents</h2>
+<p><a href="https://youtube-candl.github.io/candl-thumbnail-v1/index.html">thumbnail downloader</a></p>
+<p><a href="https://youtube-candl.github.io/candl-thumbnail-v2/index.html">thumbnail downloader<font size="1" color="red">NEW</font></a></p>
+<script>
+function light() {
+const body = document.getElementById("body");
+body.style.backgroundColor="white";
+body.style.color="black";
+}
+function dark() {
+const body = document.getElementById("body");
+body.style.backgroundColor="black";
+body.style.color="white";
+}
+function small() {
+const body = document.getElementById("body");
+body.style.fontSize="10px";
+}
+function big() {
+const body = document.getElementById("body");
+body.style.fontSize="30px";
+}
+function reset() {
+const body = document.getElementById("body");
+body.style.fontSize="16px";
+light();
+}
+</script>
+</body>
 </html>
